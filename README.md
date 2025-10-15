@@ -38,3 +38,10 @@ git config user.email "usuario@email.com"
 ~~~  bash
 git branch -M  main
 ~~~
+
+#### git remote 
+- Comando para associar o repositorio local com o remoto.
+
+~~~ bash
+git remote add origin https://github.com/nomedeusuario/nomedorepositorio.git
+~~~
