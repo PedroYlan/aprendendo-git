@@ -45,3 +45,10 @@ git branch -M  main
 ~~~ bash
 git remote add origin https://github.com/nomedeusuario/nomedorepositorio.git
 ~~~
+
+#### git push 
+- Comando para empurrar alterações no repositorio local para o remoto.
+
+~~~ bash
+git push -u origin main
+~~~
