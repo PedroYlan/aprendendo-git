@@ -28,6 +28,6 @@ git commit -m "primeiro commit"
 - Comando para configurar responsavel pelas alterações.
 
 ~~~ bash
-git config user.name "nome-do-usuario"
+git config user.name "Seu nome"
 git config user.email "usuario@email.com"
 ~~~
